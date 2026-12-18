@@ -1,0 +1,29 @@
+Period: 2022-01-10 to 2026-12-17  (1242 days)
+
+1) Winter months, price level vs heating degree days
+   +1 HDD is linked to +0.36 EUR/MWh, R-squared = 0.00
+   (a link in LEVELS can come from the season itself, so do not read it as cause)
+
+2) Daily return vs weather surprises, same day and later days
+   colder than last 5 days
+     lag 0: correlation +0.055
+     lag 1: correlation +0.019
+     lag 2: correlation -0.018
+     lag 3: correlation -0.050
+     lag 4: correlation -0.024
+   less wind than last 5 days
+     lag 0: correlation +0.045
+     lag 1: correlation -0.008
+     lag 2: correlation -0.032
+     lag 3: correlation -0.024
+     lag 4: correlation -0.008
+   If the market reacts fast, only lag 0 should be clearly non zero.
+
+3) Simple rule backtest (long if colder than last 5 days, else short)
+   whole period : {'days': 1242, 'total_return_%': -94.3, 'sharpe': -0.68, 'hit_rate_%': 47.8}
+   first half   : {'days': 621, 'total_return_%': -76.3, 'sharpe': -0.56, 'hit_rate_%': 46.5}
+   second half  : {'days': 621, 'total_return_%': -75.9, 'sharpe': -0.98, 'hit_rate_%': 49.1}
+   buy and hold : {'days': 1242, 'total_return_%': -20.8, 'sharpe': -0.05, 'hit_rate_%': 50.4}
+   trades (position changes): 379
+
+Read this with care: one rule, one market, a few years of data. A good number here is a reason to ask more questions, not a trading edge.
