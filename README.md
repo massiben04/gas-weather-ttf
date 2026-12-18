@@ -28,6 +28,8 @@ money, with a Sharpe ratio of -0.68, and did worse than buy and hold
 (-94% against -21% over 2022-2026). This is what I would expect if weather
 information is already in the price.
 
+![Results](results.png)
+
 ## Limits
 - It's only one market, with one rule, and only a few years of data. This is of course not a trading strategy.
 - I used realised weather, while traders use forecasts.
